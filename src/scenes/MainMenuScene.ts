@@ -81,6 +81,7 @@ export class MainMenuScene extends BaseScene {
     this.clearButtons();
 
     this.options = [
+      { label: 'Card Table', action: () => this.scene.start(SCENE_KEYS.CardGame) },
       { label: 'Sandbox', action: () => this.scene.start(SCENE_KEYS.Sandbox) },
       { label: 'Settings', action: () => this.scene.start(SCENE_KEYS.Settings) }
     ];

@@ -3,3 +3,8 @@
 node_modules
 dist
 *.log
+
+# Source-side raw card art (kept locally; published copies live in public/assets/)
+src/blackjack_flips/
+src/blackjack_flips_vertical/
+src/Background/

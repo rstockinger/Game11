@@ -3,6 +3,7 @@ export const SCENE_KEYS = {
   Splash: 'SplashScene',
   MainMenu: 'MainMenuScene',
   Sandbox: 'SandboxScene',
+  CardGame: 'CardGameScene',
   Settings: 'SettingsScene'
 } as const;
 

@@ -6,6 +6,7 @@ import { BootScene } from '../scenes/BootScene';
 import { SplashScene } from '../scenes/SplashScene';
 import { MainMenuScene } from '../scenes/MainMenuScene';
 import { SandboxScene } from '../scenes/SandboxScene';
+import { CardGameScene } from '../scenes/CardGameScene';
 import { SettingsScene } from '../scenes/SettingsScene';
 
 export function createGame(parent: HTMLElement, profile: GameProfile): Phaser.Game {
@@ -29,6 +30,6 @@ export function createGame(parent: HTMLElement, profile: GameProfile): Phaser.Ga
         debug: false
       }
     },
-    scene: [BootScene, SplashScene, MainMenuScene, SandboxScene, SettingsScene]
+    scene: [BootScene, SplashScene, MainMenuScene, SandboxScene, CardGameScene, SettingsScene]
   });
 }
