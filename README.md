@@ -35,13 +35,13 @@ The public repository is intentionally the starting version of the project:
 
 - `main` is the public tutorial starting point.
 - There is no public `completed` branch.
-- Gameplay currently lives in `SandboxScene`, which is a placeholder with a WASD-controlled rectangle.
+- Gameplay lives in `CardGameScene` — a 2-player card table.
 - Pirate and skeleton runtime assets are included under `public/assets/lobit/`, ready to wire into gameplay during the tutorial.
 
 ## What the starter gives you
 
 - **App shell** (`src/shell/appShell.ts`) - header, Play/Editor toggle, profile switcher, scene badge, and collapsible debug panel.
-- **Scene flow** - `BootScene` -> `SplashScene` -> `MainMenuScene` -> `SandboxScene` / `SettingsScene`.
+- **Scene flow** - `BootScene` -> `SplashScene` -> `MainMenuScene` -> `CardGameScene` / `SettingsScene`.
 - **Debug panel** - pause toggle, world-bounds overlay, live pointer + keyboard input readout, and active scene tracker.
 - **Settings** - volume + mute, persisted to `localStorage`.
 - **Profiles** - `landscape` (1280x720) and `portrait` (720x1280). Switch in the header chip or via `?profile=portrait`.
@@ -78,7 +78,7 @@ index.html
   -> src/main.ts
        -> src/shell/appShell.ts        # outer shell, stores, profile mount
             -> src/game/createGame.ts  # Phaser.Game factory
-                 -> scenes/*           # Boot -> Splash -> MainMenu -> Sandbox / Settings
+                 -> scenes/*           # Boot -> Splash -> MainMenu -> CardGame / Settings
 ```
 
 `AppContext` (`src/game/context.ts`) bundles `debugStore`, `settingsStore`, and the active profile. Every scene reaches it via `this.app` from `BaseScene`.
@@ -121,3 +121,4 @@ Settings are auto-persisted by `createSettingsStore`; every patch writes through
 ## License
 
 MIT
+# Game11
